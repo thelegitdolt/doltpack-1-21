@@ -1,0 +1,15 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "mowziesmobs:painted_acacia",
+            "mowziesmobs:painted_acacia_slab",
+            "mowziesmobs:spear",
+            "mowziesmobs:captured_grottol",
+            "mowziesmobs:sand_rake",
+            "mowziesmobs:thatch_block",
+            "mowziesmobs:naga_fang",
+            "mowziesmobs:naga_fang_dagger"
+        ]
+    }
+]

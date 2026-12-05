@@ -6,10 +6,6 @@
 		#Allows notice board displayed text to be centered instead of being left aligned
 		centered_text = true
 
-	[blocks.bunting]
-		#Makes buntings use normal block models with no animation for faster performance. When off this is only active when viewed from a distance
-		fast_buntings = false
-
 	[blocks.clock_block]
 		#Display 24h time format. False for 12h format
 		24h_format = true
@@ -124,6 +120,10 @@
 		# Range: 0.01 ~ 200.0
 		wobbling_period = 12.0
 
+	[blocks.bunting]
+		#Makes buntings use normal block models with no animation for faster performance. When off this is only active when viewed from a distance
+		fast_buntings = false
+
 	[particles.turn_particle]
 		#An RGBA color
 		initial_color = "#002A77EA"
@@ -131,14 +131,18 @@
 		fade_color = "#0032BEFA"
 
 [general]
+	#Disables Optifine warn screen
+	no_optifine_warn_screen = false
+	#Show some tooltip hints to guide players through the mod
+	tooltip_hints = true
+	#Show tooltips items that have been made placeable
+	placeable_tooltips = true
+	#Disable incompatible mods warning screen
+	no_incompatible_mods_screen = false
 	#Enable Supplementaries to base textures off external Resource Packs rather than mod's default textures. 
 	use_external_resource_pack = false
 	#Allowed Values: ALWAYS, CACHED, CACHED_ZIPPED, NEVER
 	dynamic_assets_generation_mode = "CACHED"
-	#Disables Optifine warn screen
-	no_optifine_warn_screen = false
-	#Disable incompatible mods warning screen
-	no_incompatible_mods_screen = false
 	#Enable Quark style config button on main menu
 	configs_button = true
 	#Make the config button open Moonlight's mod list, where every installed mod's config can be reached, instead of going straight to Supplementaries' own config
@@ -149,10 +153,6 @@
 	configs_button_y_offset = 0
 	#Outline the config button with a rainbow when hovered
 	configs_button_rainbow_outline = true
-	#Show some tooltip hints to guide players through the mod
-	tooltip_hints = true
-	#Show tooltips items that have been made placeable
-	placeable_tooltips = true
 	#unfunny
 	"I am very boring and I don't want any Easter Egg" = false
 
@@ -165,8 +165,6 @@
 		y = -1
 
 [tweaks]
-	#Adds an overlay to projectile weapons in gui displaying currently selected ammo
-	projectile_weapon_overlay = true
 	#Renders an enchantment glint on placeable enchanted booksNote that turning this on will make book piles use tile renderer instead of baked models making them slower to render
 	placeable_books_glint = false
 	#Enables banner pattern tooltip image preview
@@ -183,6 +181,8 @@
 	mob_head_shaders = true
 	#Sends your current chat when you die while typing
 	send_chat_on_death = true
+	#Adds an overlay to projectile weapons in gui displaying currently selected ammo
+	projectile_weapon_overlay = true
 	#Makes enderman and spider heads use vanilla texture. Enable for texture pack support
 	enderman_and_spider_head_texture_pack_support = true
 	#Show a slime overlay when you hit an entity with a slimeball
@@ -202,15 +202,11 @@
 		#Render the block outline for distant blocks that are reachable with a slingshot enchanted with Stasis
 		stasis_block_outline = true
 		#An RGBA color for the block outline in hex format, for example 0x00000066 for vanilla outline colors
-		block_outline_color = "#FFFFFFFF"
+		block_outline_color = "#FFFFFF66"
 		#How big should a slingshot projectile look
 		# Default: 0.5
 		# Range: 0.0 ~ 1.0
 		projectile_scale = 0.5
-
-	[items.lunch_basket]
-		#Adds an overlay to lunch boxes in gui displaying currently selected food
-		overlay = true
 
 	[items.altimeter]
 		#Click action for depth meter which displays current depth
@@ -222,10 +218,6 @@
 		# Default: 1
 		# Range: 1 ~ 10
 		texture_precision_multiplier = 1
-
-	[items.cannonball]
-		#Render cannonballs as 3D models
-		3d_model = true
 
 	[items.quiver]
 		#Z offset for quiver render when wearing armor. Useful for when you have custom armor bigger than vanilla to void clipping. Leave at -1 for automatic offset
@@ -258,3 +250,11 @@
 	[items.flute]
 		#Display visual particles when a playing a flute
 		note_particles = true
+
+	[items.lunch_basket]
+		#Adds an overlay to lunch boxes in gui displaying currently selected food
+		overlay = true
+
+	[items.cannonball]
+		#Render cannonballs as 3D models
+		3d_model = true

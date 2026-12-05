@@ -1,0 +1,15 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "galosphere:sterling_horse_armor",
+            "galosphere:burrow_anchor"
+        ]
+    },
+    {
+        "action": "remove_enchantment",
+        "items": [
+            "galosphere:sifting"
+        ]
+    }
+]

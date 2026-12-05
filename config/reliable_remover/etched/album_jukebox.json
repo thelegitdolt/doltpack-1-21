@@ -1,0 +1,8 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "etched:album_jukebox"
+        ]
+    }
+]
