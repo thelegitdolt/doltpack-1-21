@@ -17,7 +17,7 @@ wave_frequency = 1.0
 # Default: 1.4
 # Range: -6.0E12 ~ 6.0E12
 wave_amplitude = 1.4
-looping_world = false
+looping_world = true
 multidimensional_bands = false
 # Default: 100.0
 # Range: 0.0 ~ 100.0

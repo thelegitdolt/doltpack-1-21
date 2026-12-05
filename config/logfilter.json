@@ -4,39 +4,24 @@
   "rules": [
     {
       "name": "Suppress OpenAL info spam",
-      "enabled": false,
+      "enabled": true,
       "type": "LOGGER_NAME",
       "pattern": "org.lwjgl.openal",
       "action": "DENY"
     },
     {
-      "name": "Suppress advancement loading",
-      "enabled": false,
+      "name": "DS store",
+      "enabled": true,
       "type": "MESSAGE_REGEX",
-      "pattern": "Loaded \\d+ advancements",
+      "pattern": ".DS_Store",
       "action": "DENY"
     },
     {
-      "name": "Suppress DEBUG from server level",
-      "enabled": false,
-      "type": "LOGGER_NAME",
-      "pattern": "net.minecraft.server.level",
-      "action": "DENY",
-      "level": "DEBUG"
-    },
-    {
-      "name": "Suppress recipe loading messages",
-      "enabled": false,
+      "name": "quark composting stuff",
+      "enabled": true,
       "type": "MESSAGE_REGEX",
-      "pattern": "Loaded \\d+ recipes",
+      "pattern": "to CompostManager with chance",
       "action": "DENY"
-    },
-    {
-      "name": "Always allow error messages",
-      "enabled": false,
-      "type": "LEVEL",
-      "pattern": "ERROR",
-      "action": "ALLOW"
     }
   ]
 }
