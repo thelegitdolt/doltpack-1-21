@@ -630,37 +630,8 @@
 			ginger_pinecone_shingle = true
 			tan_pinecone_shingle = true
 
-		[types.cut_block_type.blasted_barrens]
-			ashen_sandstone = true
-			smooth_ashen_sandstone = true
-			cut_ashen_sandstone = true
-
-		[types.cut_block_type.etcetera]
-			leveled_stone = true
-
-		[types.cut_block_type.oreganized]
-			glance = true
-			polished_glance = true
-			glance_brick = true
-			dark_grimstone_brick = true
-			pale_grimstone_brick = true
-			polished_dark_grimstone = true
-			polished_pale_grimstone = true
-			cut_silver = true
-			blemished_cut_silver = true
-			tarnished_cut_silver = true
-
-		[types.cut_block_type.spawn]
-			snail_shell_tile = true
-			rotten = true
-			reefstone = true
-			algal_reefstone = true
-			reefstone_tile = true
-			date = true
-			heliostone = true
-			blasted_sandstone = true
-			cut_blasted_sandstone = true
-			smooth_blasted_sandstone = true
+		[types.cut_block_type.lowdoltenuine]
+			zinc_brick = true
 
 		[types.cake.dungeonsdelight]
 			monster_cake = true
@@ -771,10 +742,6 @@
 			chestnut = true
 			pine = true
 
-		[types.wood_type.spawn]
-			rotten = true
-			date = true
-
 		[types.leaves_type.abundant_atmosphere]
 			ashroot = true
 			gourdrot = true
@@ -846,9 +813,6 @@
 			chestnut = true
 			pine = true
 			flowering_acacia = true
-
-		[types.leaves_type.spawn]
-			date = true
 
 		[entries.wood_type.another_furniture]
 			flower_box = true
