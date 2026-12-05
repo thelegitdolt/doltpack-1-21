@@ -15,12 +15,12 @@
 
 	["Alexander Caverns"."Gingerbread Men"]
 		#If gingerbread men should drop windswept gingerbread cookies instead of gingerbread crumps
-		"This Only Makes Sense In Dolt Modpack" = false
+		"This Only Makes Sense In Dolt Modpack" = true
 
 	["Alexander Caverns"."Sack of Sating"]
 		#If sacks of sating no longer restore saturation
-		"Mid sack of sating" = false
+		"Mid sack of sating" = true
 
 	["Alexander Caverns".Tremorzilla]
 		#If tremorzillas should no longer passively break all blocks in its hitbox. Blocks are still broken when the tremorzilla attacks, or with its beam attack.
-		"Marginally Less Griefy Tremorzillas" = false
+		"Marginally Less Griefy Tremorzillas" = true

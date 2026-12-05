@@ -2,7 +2,7 @@
 	#If interacting with blocks like Flower Pots and Amendment Placeable Books should put the item they contain into your inventory, thus merging with existing stacks, instead of adding it to your hand, which is EXTREMELY ANNOYING
 	"Less Annoying Item Reclaim" = true
 	#Set this to true if you have, say, used Melancholic Hunger to remove hunger from your modpack and made food directly restore health
-	"You are literally dolt" = false
+	"You are literally dolt" = true
 
 	[Vanilla.metal_ores]
 		#If mining ores that normally drop raw ores should grant XP
@@ -11,10 +11,10 @@
 	[Vanilla.brewing]
 		#If brewing stands should no longer require fuel.
 		#If true, you need to retexture the brewing stand UI yourself to get rid of the fuel slot.
-		"Brewing Unbloating" = false
+		"Brewing Unbloating" = true
 		#If uses of awkward potions in brewing stands should be replaced with water.
 		# Also removes the water bottle + nether wart -> awkward potion recipe
-		"No More Awkward Potions" = false
+		"No More Awkward Potions" = true
 
 	[Vanilla."fall damage"]
 		#If all fall damage should be multiplied by 0.67 and then floored.
@@ -43,7 +43,7 @@
 
 	[Vanilla.elytra]
 		#If elytras should still work when they have 0 durability. Don't turn this on unless you also use another mod to make elytras unbreakable
-		"Elytra infinite durability" = false
+		"Elytra infinite durability" = true
 
 	[Vanilla.end_poem]
 		#If the end poem should never show up.
@@ -51,7 +51,7 @@
 
 	[Vanilla.beacons]
 		#If status effects given you by beacons should NOT give off potion particles
-		"Hidden beacon particles" = false
+		"Hidden beacon particles" = true
 
 	[Vanilla.farmland]
 		#Whether farmland can be untilled by sneak-right clicking them with a hoe
@@ -83,4 +83,4 @@
 
 	[Vanilla.enchantments]
 		#If enchantments other than protection should be buffed. Experimental!
-		"Erm what the sigma" = false
+		"Erm what the sigma" = true
