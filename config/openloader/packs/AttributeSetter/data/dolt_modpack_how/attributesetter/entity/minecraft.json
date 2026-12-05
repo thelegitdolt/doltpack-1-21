@@ -1,0 +1,30 @@
+{
+    "sniffer": [
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 28,
+            "operation": "BASE"
+        }
+    ],
+    "skeleton": [
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 10,
+            "operation": "BASE"
+        }
+    ],
+    "chicken": [
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 10,
+            "operation": "BASE"
+        }
+    ],
+    "strider": [
+        {
+            "attribute": "minecraft:generic.max_health",
+            "value": 14,
+            "operation": "BASE"
+        }
+    ]
+}

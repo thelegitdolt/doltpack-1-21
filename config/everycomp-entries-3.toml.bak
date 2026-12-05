@@ -880,15 +880,6 @@
 		[types.leaves_type.spawn]
 			date = true
 
-		[entries.wood_type.another_furniture]
-			flower_box = true
-			shelf = true
-			shutter = true
-			bench = true
-			table = true
-			drawer = true
-			chair = true
-
 		[entries.wood_type.architects_palette]
 			board_stairs = true
 			railing = true

@@ -1,6 +1,5 @@
 {
-  "type": "dungeonsdelight:monster_cooking",
-  "cookingtime": 200,
+  "type": "farmersdelight:cooking",
   "experience": 1.0,
   "ingredients": [
     {
@@ -16,8 +15,8 @@
       "tag": "minecraft:sniffer_egg_hatch_boost"
     }
   ],
-  "recipe_book_tab": "misc",
   "result": {
+    "count": 1,
     "id": "dungeonsdelight:snifferwurst"
   }
 }

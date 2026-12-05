@@ -1,13 +1,13 @@
 {
-  "type": "dungeonsdelight:monster_cooking",
+  "type": "farmersdelight:cooking",
   "container": {
-    "item": "minecraft:bread"
+    "count": 1,
+    "id": "minecraft:bread"
   },
-  "cookingtime": 200,
   "experience": 1.0,
   "ingredients": [
     {
-      "item": "dungeonsdelight:cooked_snifferwurst"
+      "item": "dungeonsdelight:snifferwurst"
     },
     {
       "tag": "dungeonsdelight:ancient_flora"
@@ -22,8 +22,9 @@
       "tag": "minecraft:sniffer_egg_hatch_boost"
     }
   ],
-  "recipe_book_tab": "monster_meals",
+  "recipe_book_tab": "meals",
   "result": {
+    "count": 1,
     "id": "dungeonsdelight:snuffledog"
   }
 }
