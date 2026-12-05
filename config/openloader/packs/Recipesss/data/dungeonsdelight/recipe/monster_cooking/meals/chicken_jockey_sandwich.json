@@ -25,8 +25,8 @@
       "tag": "forge:crops/cabbage"
     }
   ],
-  "recipe_book_tab": "meals",
+  "recipe_book_tab": "monster_meals",
   "result": {
-    "item": "dungeonsdelight:chicken_jockey_sandwich"
+    "item": {"id": "dungeonsdelight:chicken_jockey_sandwich"}
   }
 }

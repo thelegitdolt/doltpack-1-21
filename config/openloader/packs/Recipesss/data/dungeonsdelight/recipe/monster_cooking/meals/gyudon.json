@@ -22,8 +22,8 @@
       "item": "farmersdelight:onion"
     }
   ],
-  "recipe_book_tab": "meals",
+  "recipe_book_tab": "monster_meals",
   "result": {
-    "item": "dungeonsdelight:gyudon"
+    "item": {"id": "dungeonsdelight:gyudon"}
   }
 }

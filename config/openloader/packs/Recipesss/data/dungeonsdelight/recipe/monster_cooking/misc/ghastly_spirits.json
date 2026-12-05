@@ -22,8 +22,7 @@
       "item": "netherexp:wisp_bottle"
     }
   ],
-  "recipe_book_tab": "misc",
   "result": {
-    "item": "dungeonsdelight:ghastly_spirits"
+    "item": {"id": "dungeonsdelight:ghastly_spirits"}
   }
 }

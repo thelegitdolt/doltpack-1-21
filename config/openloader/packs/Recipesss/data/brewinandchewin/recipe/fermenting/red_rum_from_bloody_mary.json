@@ -1,11 +1,13 @@
 {
   "type": "brewinandchewin:fermenting",
-  "basefluid": {
-    "count": 1000,
-    "fluid": "brewinandchewin:bloody_mary"
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#brewinandchewin:bloody_mary"
+    },
+    "unit": "millibuckets"
   },
   "experience": 1.0,
-  "fermentingtime": 4800,
   "ingredients": [
     {
       "item": "minecraft:crimson_fungus"
@@ -20,10 +22,10 @@
       "tag": "netherexp:shroomlights"
     }
   ],
-  "recipe_book_tab": "drinks",
   "result": {
-    "count": 1000,
-    "fluid": "brewinandchewin:red_rum"
+    "amount": 1000,
+    "id": "brewinandchewin:red_rum"
   },
-  "temperature": 5
+  "temperature": 5,
+  "unit": "millibuckets"
 }

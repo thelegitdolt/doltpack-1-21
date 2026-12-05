@@ -6,7 +6,8 @@
   "loops": 5,
   "results": [
     {
-      "item": "create:precision_mechanism"
+      "chance": 120.0,
+      "id": "create:precision_mechanism"
     }
   ],
   "sequence": [
@@ -22,7 +23,7 @@
       ],
       "results": [
         {
-          "item": "create:incomplete_precision_mechanism"
+          "id": "create:incomplete_precision_mechanism"
         }
       ]
     },
@@ -38,7 +39,7 @@
       ],
       "results": [
         {
-          "item": "create:incomplete_precision_mechanism"
+          "id": "create:incomplete_precision_mechanism"
         }
       ]
     },
@@ -54,12 +55,12 @@
       ],
       "results": [
         {
-          "item": "create:incomplete_precision_mechanism"
+          "id": "create:incomplete_precision_mechanism"
         }
       ]
     }
   ],
-  "transitionalItem": {
-    "item": "create:incomplete_precision_mechanism"
+  "transitional_item": {
+    "id": "create:incomplete_precision_mechanism"
   }
 }

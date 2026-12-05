@@ -22,8 +22,8 @@
       "tag": "dungeonsdelight:fleshes"
     }
   ],
-  "recipe_book_tab": "meals",
+  "recipe_book_tab": "monster_meals",
   "result": {
-    "item": "dungeonsdelight:malicious_sandwich"
+    "item": {"id": "dungeonsdelight:malicious_sandwich"}
   }
 }

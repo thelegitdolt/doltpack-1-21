@@ -106,6 +106,16 @@
     "netherexp:nether/soul_sand_valley/big_brain_time": {
       "title": "Yeah, This is Big Brain Time",
       "icon": "netherexp:cerebrage_claret_stem"
+    },
+    "aeronautics:root": {
+      "title": "Create Aeronautics",
+      "icon": "aeronautics:white_envelope",
+      "background": "aeronautics:textures/gui/advancement.png"
+    },
+    "simulated:root": {
+      "title": "Create Simulated",
+      "icon": "simulated:contraption_diagram",
+      "background": "simulated:textures/gui/advancement.png"
     }
   }
 }

@@ -16,8 +16,8 @@
       "item": "quark:glow_shroom"
     }
   ],
-  "recipe_book_tab": "meals",
+  "recipe_book_tab": "monster_meals",
   "result": {
-    "item": "dungeonsdelight:ominous_omelette"
+    "item": {"id": "dungeonsdelight:ominous_omelette"}
   }
 }

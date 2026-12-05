@@ -22,8 +22,8 @@
       "tag": "minecraft:sniffer_egg_hatch_boost"
     }
   ],
-  "recipe_book_tab": "meals",
+  "recipe_book_tab": "monster_meals",
   "result": {
-    "item": "dungeonsdelight:snuffledog"
+    "item": {"id": "dungeonsdelight:snuffledog"}
   }
 }
