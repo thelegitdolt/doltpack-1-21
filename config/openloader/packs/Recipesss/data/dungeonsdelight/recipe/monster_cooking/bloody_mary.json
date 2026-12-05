@@ -18,8 +18,6 @@
   ],
   "recipe_book_tab": "monster_drinks",
   "result": {
-    "item": {
-      "id": "dungeonsdelight:bloody_mary"
-    }
+    "id": "dungeonsdelight:bloody_mary"
   }
 }

@@ -24,6 +24,6 @@
   ],
   "recipe_book_tab": "monster_meals",
   "result": {
-    "item": {"id": "dungeonsdelight:malicious_sandwich"}
+    "id": "dungeonsdelight:malicious_sandwich"
   }
 }

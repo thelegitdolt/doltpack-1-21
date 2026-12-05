@@ -27,6 +27,6 @@
   ],
   "recipe_book_tab": "monster_meals",
   "result": {
-    "item": {"id": "dungeonsdelight:chicken_jockey_sandwich"}
+    "id": "dungeonsdelight:chicken_jockey_sandwich"
   }
 }
