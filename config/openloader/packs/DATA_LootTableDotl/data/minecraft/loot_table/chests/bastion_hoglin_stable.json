@@ -92,8 +92,10 @@
           "type": "minecraft:item",
           "functions": [
             {
-              "function": "minecraft:set_nbt",
-              "tag": "{FluidLevel:1}"
+              "function": "minecraft:set_components",
+              "components": {
+                "caverns_and_chasms:fluid_level": 1
+              }
             }
           ],  
           "name": "caverns_and_chasms:golden_lava_bucket",
@@ -103,8 +105,10 @@
           "type": "minecraft:item",
           "functions": [
             {
-              "function": "minecraft:set_nbt",
-              "tag": "{FluidLevel:2}"
+              "function": "minecraft:set_components",
+              "components": {
+                "caverns_and_chasms:fluid_level": 2
+              }
             }
           ],  
           "name": "caverns_and_chasms:golden_lava_bucket",

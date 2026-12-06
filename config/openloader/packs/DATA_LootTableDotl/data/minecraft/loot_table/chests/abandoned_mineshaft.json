@@ -51,51 +51,6 @@
     },
 
 
-    {
-      "#comment": "book",
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{StoredEnchantments: [{lvl: 3, id: \"minecraft:fortune\"}]}"
-            }
-          ],  
-          "weight": 2,
-          "name": "minecraft:enchanted_book"
-        },
-        {
-          "weight": 3,
-          "type": "minecraft:empty"
-        }
-      ],
-      "rolls": 1.0
-    },
-
-
-    {
-      "#comment": "clover",
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "buzzier_bees:four_leaf_clover",
-          "weight": 0,
-          "quality": 1
-        },
-        {
-          "type": "minecraft:empty"
-        }
-      ],
-      "rolls": 1.0
-    },
-
-
-
-
-
-
-
 
     {
       "#comment": "treasure",
@@ -306,28 +261,6 @@
           ],
           "name": "farmersdelight:bone_broth",
           "weight": 10
-        },
-        {
-          "weight": 2,
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{BlockEntityTag: {Container: {id: \"minecraft:bowl\", Count: 1}, Inventory: {Size: 9, Items: [{Slot: 6, id: \"minecraft:mushroom_stew\", Count: 1}]}}}"
-            }
-          ],  
-          "name": "farmersdelight:cooking_pot"
-        },
-        {
-          "weight": 2,
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:set_nbt",
-              "tag": "{BlockEntityTag: {Container: {id: \"minecraft:bowl\", Count: 1}, Inventory: {Size: 9, Items: [{Slot: 6, id: \"farmersdelight:bone_broth\", Count: 1}]}}}"
-            }
-          ],  
-          "name": "farmersdelight:cooking_pot"
         },
         {
           "weight": 2,
