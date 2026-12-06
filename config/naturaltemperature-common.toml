@@ -209,7 +209,7 @@ u_variability_zone_11 = 0.4
 # Default: 0.55
 # Range: 0.0 ~ 1.0
 u_variability_zone_12 = 0.55
-extra_bands = false
+extra_bands = true
 # Default: 10.0
 # Range: 1.0 ~ 100.0
 percentage_coverage_zone_1 = 10.0
