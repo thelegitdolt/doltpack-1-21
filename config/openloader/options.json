@@ -17,7 +17,7 @@
       "absolute paths.                                                                 "
     ],
     "//default": [],
-    "value": []
+    "value": ["config/openloader/data","config/openloader/resources"]
   },
   "load_datapacks_dir": {
     "//": [

@@ -6,7 +6,7 @@
   "addition": {
     "item": "caverns_and_chasms:turquoise"
   },
-  "color": "green",
+  "color": { "color": "green"},
   "conditions": [
     {
       "type": "quark:flag",
