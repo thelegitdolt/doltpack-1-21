@@ -68,7 +68,7 @@
             {
               "count": {
                 "type": "minecraft:uniform",
-                "max": 1.0,
+                "max": 0.4,
                 "min": 0.0
               },
               "enchantment": "minecraft:looting",
