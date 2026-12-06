@@ -5,7 +5,7 @@
     "item": "minecraft:netherite_ingot"
   },
   "base": {
-    "item": "minecraft:copper_backtank"
+    "item": "create:copper_backtank"
   },
   "result": {
     "id": "create:netherite_backtank"

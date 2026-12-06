@@ -33,13 +33,6 @@
           "condition": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "type": "sullysmod:jungle_spider"
-          }
-        },
-        {
-          "condition": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
             "type": "minecraft:cave_spider"
           }
         }
