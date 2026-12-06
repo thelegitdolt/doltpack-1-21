@@ -4,9 +4,9 @@
     "item": "quark:smithing_template_rune"
   },
   "addition": {
-    "item": "minecraft:amethyst"
+    "item": "galosphere:allurite_shard"
   },
-  "color": { "color": "purple"},
+  "color": { "color": "cyan"},
   "conditions": [
     {
       "type": "quark:flag",

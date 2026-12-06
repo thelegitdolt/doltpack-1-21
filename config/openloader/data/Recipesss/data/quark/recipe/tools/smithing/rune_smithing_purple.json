@@ -4,9 +4,9 @@
     "item": "quark:smithing_template_rune"
   },
   "addition": {
-    "item": "minecraft:lapis_lazuli"
+    "item": "minecraft:amethyst_shard"
   },
-  "color": { "color": "cyan"},
+  "color": { "color": "purple"},
   "conditions": [
     {
       "type": "quark:flag",
