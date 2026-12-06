@@ -1,0 +1,6 @@
+{
+  "type": "netherexp:replace_item",
+  "conditions": [],
+  "target": "darkerdepths:rope",
+  "replacement": "farmersdelight:rope"
+}

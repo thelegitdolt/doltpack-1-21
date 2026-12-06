@@ -699,6 +699,9 @@
 		[types.cake.nomansland]
 			fruit_cake = true
 
+		[types.cake.farmersrespite]
+			coffee_cake = true
+
 		[types.lantern.architects_palette]
 			nether_brass_lantern = true
 
@@ -879,15 +882,6 @@
 
 		[types.leaves_type.spawn]
 			date = true
-
-		[entries.wood_type.another_furniture]
-			flower_box = true
-			shelf = true
-			shutter = true
-			bench = true
-			table = true
-			drawer = true
-			chair = true
 
 		[entries.wood_type.architects_palette]
 			board_stairs = true
