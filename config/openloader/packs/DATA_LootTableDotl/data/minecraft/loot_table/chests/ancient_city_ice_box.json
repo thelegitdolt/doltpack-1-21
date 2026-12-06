@@ -44,8 +44,10 @@
           "type": "minecraft:item",
           "functions": [
             {
-              "function": "minecraft:set_nbt",
-              "tag": "{FluidLevel:1}"
+              "function": "minecraft:set_components",
+              "components": {
+                "caverns_and_chasms:fluid_level": 1
+              }
             }
           ],  
           "name": "caverns_and_chasms:golden_powder_snow_bucket"

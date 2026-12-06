@@ -200,12 +200,6 @@
           "type": "minecraft:item",
           "name": "minecraft:iron_horse_armor"
         },
-        {
-          "type": "minecraft:item",
-          "weight": 3,
-          "name": "sullysmod:music_disc_scour"
-        },
-
 
         {
           "type": "minecraft:item",

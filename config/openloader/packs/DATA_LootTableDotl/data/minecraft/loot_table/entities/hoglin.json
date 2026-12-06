@@ -63,11 +63,12 @@
             {
               "count": {
                 "type": "minecraft:uniform",
-                "max": 1.0,
+                "max": 0.5,
                 "min": 0.0
               },
-              "function": "minecraft:looting_enchant"
-            }
+              "enchantment": "minecraft:looting",
+              "function": "minecraft:enchanted_count_increase"
+            },
           ],
           "name": "minecraft:leather"
         }
@@ -85,11 +86,11 @@
           "conditions": [
               {
                 "condition": "minecraft:entity_properties",
-                "entity": "killer",
+                "entity": "attacker",
                 "predicate": {
                   "equipment": {
                     "mainhand": {
-                      "tag": "farmersdelight:tools/knives"
+                      "items": "#farmersdelight:tools/knives"
                     }
                   }
                 }
