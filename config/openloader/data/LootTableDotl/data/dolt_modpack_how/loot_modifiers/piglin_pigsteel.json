@@ -6,6 +6,6 @@
       "loot_table_id": "minecraft:gameplay/piglin_bartering"
     }
   ],
-  "target_item": "minecraft:iron_nugget",
-  "replacement_item": "pigsteel:pigsteel_chunk"
+  "target": "minecraft:iron_nugget",
+  "replacement": "pigsteel:pigsteel_chunk"
 }

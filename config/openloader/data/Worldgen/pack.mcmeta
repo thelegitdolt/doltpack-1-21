@@ -1,0 +1,18 @@
+{
+	"pack": {
+    "description": "Yeah worldgen",
+    "pack_format": 15
+  },
+	"filter": {
+    "block": [
+      {
+        "namespace": "immersiveenchanting",
+        "path": "worldgen/structure"            
+      },
+      {
+        "namespace": "oreganized",
+        "path": "neoforge/biome_modifier/add_silver_ores"            
+      } 
+    ]    
+  }         
+}
