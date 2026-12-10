@@ -10,10 +10,10 @@ val a = [
     "cavedelight:star_cookie",
     "windswept:gingerbread_cookie",
     "farmersdelight:sweet_berry_cookie",
-    "abnormals_delight:environmental/cherry_cookie",
-    "abnormals_delight:upgrade_aquatic/mulberry_cookie",
+    "abnormals_delight:cherry_cookie",
+    "abnormals_delight:mulberry_cookie",
     "farmersdelight:honey_cookie",
-    "abnormals_delight:autumnity/maple_cookie"
+    "abnormals_delight:maple_cookie"
 ];
 
 for i in a {
@@ -22,7 +22,7 @@ for i in a {
 
 
 function addCookie(result as string, ing as string, cookieType as string) as void {
-    val wheat = <item:minecraft:wheat> | <tag:item:c:flour/wheat>;
+    val wheat = <item:minecraft:wheat> | <tag:item:c:flours/wheat>;
 
     craftingTable.remove(<item:${result}>);
     craftingTable.addShapeless(cookieType + "cookie_based", <item:${result}> * 4, [

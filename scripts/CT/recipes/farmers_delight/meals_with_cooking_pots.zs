@@ -16,11 +16,8 @@ craftingTable.removeByName("alexscaves:vesper_stew");
     <item:minecraft:bowl>, 1.0, 200);
 
 val all_weird_things = [
-    "abnormals_delight:neapolitan/adzuki_curry",
-    "minecraft:rabbit_stew_from_brown_mushroom",
-    "minecraft:rabbit_stew_from_red_mushroom",
-    "minecraft:mushroom_stew",
-    "minecraft:beetroot_soup",
+    "abnormals_delight:adzuki_curry",
+    "minecraft:mushroom_stew"
 ];
 
 for thing in all_weird_things {

@@ -4,8 +4,7 @@ DebugUtil.startScript("recipes/farmers_delight/bone_broth_with_items");
 <recipetype:farmersdelight:cooking>.removeByName("farmersdelight:cooking/bone_broth");
 
 val broths = [
-    "minecraft:red_mushroom", "minecraft:brown_mushroom", "minecraft:hanging_roots",  "minecraft:glow_lichen", "minecraft:glow_berries",
-    "quark:glow_shroom", "quark:glow_lichen_growth", "sullysmod:lanternfish"
+    "minecraft:red_mushroom", "minecraft:brown_mushroom", "minecraft:hanging_roots",  "minecraft:glow_lichen", "minecraft:glow_berries"
 ] as string[];
 
 for broth in broths {

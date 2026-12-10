@@ -1,7 +1,7 @@
 DebugUtil.startScript("/Recipes/farmers_delight/dough_sex"); 
     
 
-val wheat = <item:minecraft:wheat> | <tag:item:c:flour/wheat>;
+val wheat = <item:minecraft:wheat> | <tag:item:c:flours/wheat>;
 
 craftingTable.removeByName("farmersdelight:wheat_dough_from_water"); 
 craftingTable.removeByName("farmersdelight:wheat_dough_from_egg");
