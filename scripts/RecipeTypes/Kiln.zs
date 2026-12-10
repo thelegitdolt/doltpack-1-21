@@ -38,7 +38,9 @@ public class Kiln {
             "ingredient": {
                 "item": input.registryName.toString()
             },
-            "result": output.registryName.toString()
+            "result": {
+                "id": output.registryName.toString()
+            }
         }); 
     }
 
@@ -52,7 +54,9 @@ public class Kiln {
             "ingredient": {
                 "tag": input.id
             },
-            "result": output.registryName.toString()
+            "result": {
+                "id": output.registryName.toString()
+            }
         }); 
     }
 

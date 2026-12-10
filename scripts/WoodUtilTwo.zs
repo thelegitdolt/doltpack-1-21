@@ -59,8 +59,8 @@ public class WoodTypeInstance {
     public var otherPred as function(a as ResourceLocation) as bool: get, set = (res) => true; 
     public var nameOverride as ResourceLocation: get, set = ResourceLocation.fromNamespaceAndPath("minecraft", "air");
 
-    private static var hierarchy = ["dolt_mod_how", "woodworks", "quark"] as string[];
-    private static var everyCompHierarchy = ["abnww", "q"] as string[];
+    private static var hierarchy = ["dolt_mod_how", "woodworks", "quark", "nomansland"] as string[];
+    private static var everyCompHierarchy = ["abnww", "q", "nml"] as string[];
 
 
     public static create(mainPred as function(a as ResourceLocation) as bool = (res) => true, 
@@ -294,12 +294,6 @@ public class WoodGroup {
         var a = new WoodGroup(); 
         a.blacklist = blackList;
         return a;
-    }
-    
-    public length() as usize {
-        for name, woodlist in woodLists {
-            return woodlist.map.keys.length; 
-        } return 0; 
     }
 
     public forceOverride(member as string, name as string, overrider as ResourceLocation) as WoodGroup {    
