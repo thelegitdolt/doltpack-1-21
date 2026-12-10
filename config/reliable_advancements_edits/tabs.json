@@ -1,6 +1,15 @@
 {
   "version": 1,
-  "tabs": {},
+  "tabs": {
+    "minecraft:adventure/trim_with_all_exclusive_armor_patterns": {
+      "positions": {
+        "minecraft:adventure/trim_with_all_exclusive_armor_patterns": [
+          -2,
+          7
+        ]
+      }
+    }
+  },
   "deleted_advancements": {},
   "derived_presentation": {
     "architects_palette:main/root": {
@@ -116,6 +125,11 @@
       "title": "Create Simulated",
       "icon": "simulated:contraption_diagram",
       "background": "simulated:textures/gui/advancement.png"
+    },
+    "doltagen:mining/root": {
+      "title": "Mining",
+      "icon": "minecraft:stone_pickaxe",
+      "background": "minecraft:textures/block/deepslate.png"
     }
   }
 }
