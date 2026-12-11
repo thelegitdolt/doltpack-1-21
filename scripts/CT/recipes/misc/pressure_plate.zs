@@ -36,7 +36,15 @@ val a = [
     "minecraft:heavy_weighted_pressure_plate",
     "minecraft:light_weighted_pressure_plate", 
     "minecraft:polished_blackstone_pressure_plate",
-    "caverns_and_chasms:hold_plate"
+    "caverns_and_chasms:hold_pressure_plate",
+    "caverns_and_chasms:waxed_lift_pressure_plate",
+    "caverns_and_chasms:waxed_weathered_lift_pressure_plate",
+    "caverns_and_chasms:waxed_exposed_lift_pressure_plate",
+    "caverns_and_chasms:waxed_oxidized_lift_pressure_plate",
+    "caverns_and_chasms:lift_pressure_plate",
+    "caverns_and_chasms:weathered_lift_pressure_plate",
+    "caverns_and_chasms:exposed_lift_pressure_plate",
+    "caverns_and_chasms:oxidized_lift_pressure_plate"
 ];
 
 for i in a {

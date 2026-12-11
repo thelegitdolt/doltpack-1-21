@@ -7,7 +7,6 @@ addCookie("spawn:date_cookie", "spawn:dates", "date_");
 addCookie("farmersrespite:green_tea_cookie", "farmersrespite:green_tea_leaves", "green_tea_");
 
 val a = [
-    "cavedelight:star_cookie",
     "windswept:gingerbread_cookie",
     "farmersdelight:sweet_berry_cookie",
     "abnormals_delight:cherry_cookie",
