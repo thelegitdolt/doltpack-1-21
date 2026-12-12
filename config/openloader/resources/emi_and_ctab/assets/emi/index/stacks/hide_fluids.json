@@ -28,11 +28,6 @@
     },
     {
       "type": "fluid",
-      "id": "sullysmod:molten_amber_fluid",
-      "amount": 0
-    },
-    {
-      "type": "fluid",
       "id": "create:potion",
       "amount": 0
     },
@@ -214,6 +209,42 @@
     {
       "type": "fluid",
       "id": "farmersrespite:black_tea",
+      "amount": 0
+    },
+
+    {
+      "type": "fluid",
+      "id": "the_beyond:gellid_void",
+      "amount": 0
+    },
+    {
+      "type": "fluid",
+      "id": "minecraft:milk",
+      "amount": 0
+    },
+    {
+      "type": "fluid",
+      "id": "aeronautics:levitite_blend",
+      "amount": 0
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:melon_juice_with_milk",
+      "amount": 0
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:dandelion_tea_with_sugar",
+      "amount": 0
+    },
+    {
+      "type": "fluid",
+      "id": "farmersrespite:hot_cocoa_with_milk",
+      "amount": 0
+    },
+    {
+      "type": "fluid",
+      "id": "nomansland:resin_oil",
       "amount": 0
     }
   ]
