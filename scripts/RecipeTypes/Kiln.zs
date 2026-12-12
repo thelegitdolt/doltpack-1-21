@@ -28,6 +28,12 @@ public class Kiln {
             recipe.ingredients[0], recipe.resultItem, recipe.experience, recipe.group, recipe.cookingTime / 2);
     }
 
+    public static convert(name as string, isBlocks as bool = true) as void {
+        val rec = (furnace.getRecipeByName(name).value as Recipe<SingleRecipeInput>) as SmeltingRecipe;
+        var category = isBlocks ? "blocks" : "misc"; 
+        Kiln.newRecipe(RUtil.getRecipeString(name) + "_but_baking_instead", rec.ingredients[0], rec.resultItem, rec.experience, category, rec.cookingTime / 2);
+    }
+
     public static newRecipe(name as string, input as IItemStack, output as IItemStack, xp as float = 0.1, category as string = "misc", duration as int = 100) as void {
         <recipetype:clayworks:baking>.addJsonRecipe(name,
         {

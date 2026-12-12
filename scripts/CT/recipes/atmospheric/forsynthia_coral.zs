@@ -2,7 +2,7 @@ DebugUtil.startScript("recipes/atmospheric/forsynthia_coral");
     
 
 craftingTable.removeByName("atmospheric:red_dye_from_firethorn");
-<recipetype:farmersdelight:cutting>.removeByName("abnormals_delight:cutting/firethorn");
+<recipetype:farmersdelight:cutting>.removeByName("atmospheric:cutting/firethorn");
 <recipetype:farmersdelight:cutting>.addRecipe("firethorn_cut_to_coral_dye", <item:atmospheric:firethorn>, [
     <item:dye_depot:coral_dye> * 2
 ], <item_ability:knife_dig>);
