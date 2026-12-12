@@ -10,6 +10,10 @@
 				"path": "silver_ingot_compat_galosphere"            
 			},
 			{
+				"namespace": "blasted_barrens",
+				"path": "compat/ashen_sand_from_crafting"            
+			},
+			{
 				"namespace": "nest_egg",
 				"path": "duck_egg"            
 			},

@@ -108,6 +108,15 @@ as string[];
         }
     }
 
+    public static askIng(i as IIngredient, pred as function(a as ItemDefinition) as bool) as bool {
+        if i.items.length == 1 {
+            return pred(i.items[0]);
+        }
+        else {
+            return false; 
+        }
+    }
+
     
     public static getSingleItemIngredient(i as IIngredient) as IItemStack {
         if i.items.length == 1 {

@@ -44,9 +44,5 @@ function dyeMatches(tag as KnownTag<ItemDefinition>, ing as IIngredient) as bool
     return false; 
 }
 
-RUtil.printStuff(rl => {
-    return rl.getNamespace() == "clayworks" && "door" in rl.getPath();
-});
-
 
 DebugUtil.endScript("recipes/dye_depot/remove_dye_mixing"); 
