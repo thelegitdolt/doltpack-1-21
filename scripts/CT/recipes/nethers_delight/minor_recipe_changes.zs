@@ -8,7 +8,7 @@ craftingTable.addShaped("tear_poppers_good", <item:mynethersdelight:tear_popsicl
 
 craftingTable.removeByName("mynethersdelight:crafting/hotcream_bucket");
 <recipetype:farmersdelight:cooking>.removeByName("mynethersdelight:cooking/chilidog");
-<recipetype:farmersdelight:cutting>.removeByName("mynethersdelight:cutting/blaze_rod");
+<recipetype:farmersdelight:cutting>.removeByName("mynethersdelight:cutting/balze_rod");
 
 craftingTable.removeByName("mynethersdelight:crafting/breakfast_sampler");
 craftingTable.addShapeless("crafting/breakfast_sampler_good_sex", <item:mynethersdelight:breakfast_sampler>, 

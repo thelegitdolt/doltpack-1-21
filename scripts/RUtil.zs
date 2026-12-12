@@ -164,4 +164,13 @@ as string[];
         stoneCutter.addRecipe(recipe.id.getPath() +"_based", recipe.value.resultItem * count, recipe.value.ingredients[0]);
         stoneCutter.removeByName(recipeStr);
     }
+
+    public static printStuff(pred as function(a as ResourceLocation) as bool) as void {
+        println("PRINTING SEXY STUFF");
+        for i in game.items {
+            if pred(i.registryName) {
+                println(i.registryName);
+            }
+        }
+    }
 }
