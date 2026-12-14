@@ -48,7 +48,7 @@ for i in game.items {
 }
 
 for i in <tag:item:farmersdelight:feasts> {
-    i.definition.maxStackSize = 100;
+    i.defaultInstance.definition.maxStackSize = 100;
 }
 
 
