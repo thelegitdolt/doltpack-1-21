@@ -14,7 +14,6 @@ import crafttweaker.api.tag.type.KnownTag;
 import crafttweaker.api.recipe.type.CraftingRecipe;
 
 for recipe in (craftingTable.allRecipes as stdlib.List<RecipeHolder<CraftingRecipe>>) {
-    println("tes ttest " + recipe.id);
     if isDyeMixRecipe((recipe.value as Recipe<CraftingInput>) as CraftingRecipe) {
         craftingTable.removeByName(recipe.id);
     }
@@ -22,7 +21,6 @@ for recipe in (craftingTable.allRecipes as stdlib.List<RecipeHolder<CraftingReci
 
 function isDyeMixRecipe(recipe as CraftingRecipe) as bool {
     for ingredient in recipe.ingredients {
-        println(ingredient.commandString);
         if !dyeMatches(<tag:item:c:dyes>, ingredient) {
             return false; 
         }
