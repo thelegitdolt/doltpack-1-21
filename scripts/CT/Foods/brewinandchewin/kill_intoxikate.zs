@@ -7,8 +7,10 @@ import crafttweaker.api.entity.effect.MobEffect;
 import crafttweaker.api.item.IItemStack;
 
 for item in game.items {
-    var food = item.food;
-    item.definition.food = food.withoutEffect(<mobeffect:brewinandchewin:intoxication>);
+    if item.has(<componenttype:minecraft:food>) {
+        var food = item.food;
+        item.definition.food = food.withoutEffect(<mobeffect:brewinandchewin:intoxication>);
+    }
 }
 
 DebugUtil.endScript("foods/brewinandchewin/kill_intoxikate"); 
